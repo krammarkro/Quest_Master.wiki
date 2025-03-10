@@ -18,11 +18,11 @@ Quest_Master is a **self-hosted Discord bot** designed to assist scanlation grou
 
 ## 📂 Wiki Pages
 
-- [[Installation & Setup](https://chatgpt.com/c/67cec868-35a0-8013-9533-c89dba88209a#)] – Step-by-step guide to setting up the bot.
-- [[Configuration Guide](https://chatgpt.com/c/67cec868-35a0-8013-9533-c89dba88209a#)] – Detailed explanation of `settings.toml`.
-- [[Commands](https://chatgpt.com/c/67cec868-35a0-8013-9533-c89dba88209a#)] – Full list of available bot commands.
-- [[Troubleshooting](https://chatgpt.com/c/67cec868-35a0-8013-9533-c89dba88209a#)] – Solutions to common issues.
-- [[Contributing](https://chatgpt.com/c/67cec868-35a0-8013-9533-c89dba88209a#)] – How to contribute to the project.
+- [Installation & Setup(https://chatgpt.com/c/67cec868-35a0-8013-9533-c89dba88209a#)] – Step-by-step guide to setting up the bot.
+- [Configuration Guide(https://chatgpt.com/c/67cec868-35a0-8013-9533-c89dba88209a#)] – Detailed explanation of `settings.toml`.
+- [Commands(https://chatgpt.com/c/67cec868-35a0-8013-9533-c89dba88209a#)] – Full list of available bot commands.
+- [Troubleshooting(https://chatgpt.com/c/67cec868-35a0-8013-9533-c89dba88209a#)] – Solutions to common issues.
+- [Contributing(https://chatgpt.com/c/67cec868-35a0-8013-9533-c89dba88209a#)] – How to contribute to the project.
 
 For more details, check the respective pages in the Wiki!
 
@@ -32,8 +32,8 @@ For more details, check the respective pages in the Wiki!
 
 If you have suggestions or encounter any issues, please open a **GitHub Issue**:
 
-- [[📌 Submit a Feature Request](https://github.com/krammarkro/Quest_Master/issues)]
-- [[🐛 Report an Issue](https://github.com/krammarkro/Quest_Master/issues)]
+- [📌 Submit a Feature Request(https://github.com/krammarkro/Quest_Master/issues)]
+- [🐛 Report an Issue(https://github.com/krammarkro/Quest_Master/issues)]
 ---
 
 ## 📜 License
