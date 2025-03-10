@@ -32,8 +32,8 @@ For more details, check the respective pages in the Wiki!
 
 If you have suggestions or encounter any issues, please open a **GitHub Issue**:
 
-- [[📌 Submit a Feature Request](https://github.com/krammarkro/Quest_Master/issues)]
-- [[🐛 Report an Issue](https://github.com/krammarkro/Quest_Master/issues)]
+- [📌 Submit a Feature Request](https://github.com/krammarkro/Quest_Master/issues)
+- [🐛 Report an Issue](https://github.com/krammarkro/Quest_Master/issues)
 ---
 
 ## 📜 License
