@@ -70,10 +70,10 @@ Quest_Master relies on Google Sheets to track assignments. You need two main spr
 - Ensure their Discord ID and relevant roles are added correctly in the **Staff Sheet** before using `/assign` or `/bulkassign`.
 
 #### **Example Staff Document:**  
-[[Google Spreadsheet Example](https://docs.google.com/spreadsheets/d/1fwX6xHKACtr-61pCsQUVVmDM3rjIkDPDLShFY9o5npY/edit?usp=sharing)](https://docs.google.com/spreadsheets/d/1fwX6xHKACtr-61pCsQUVVmDM3rjIkDPDLShFY9o5npY/edit?usp=sharing)
+[Google Spreadsheet Example](https://docs.google.com/spreadsheets/d/1fwX6xHKACtr-61pCsQUVVmDM3rjIkDPDLShFY9o5npY/edit?usp=sharing)
 
 #### **Example Progress Document:**  
-[[Google Spreadsheet Example](https://docs.google.com/spreadsheets/d/1CV44SsLShporYYjFS_esFALAfrKZ_Wpd-jyc6RCyZbo/edit?gid=88965702)](https://docs.google.com/spreadsheets/d/1CV44SsLShporYYjFS_esFALAfrKZ_Wpd-jyc6RCyZbo/edit?gid=88965702)
+[Google Spreadsheet Example](https://docs.google.com/spreadsheets/d/1CV44SsLShporYYjFS_esFALAfrKZ_Wpd-jyc6RCyZbo/edit?gid=88965702)
 
 ---
 
