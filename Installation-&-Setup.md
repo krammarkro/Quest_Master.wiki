@@ -42,10 +42,9 @@ pip install -r requirements.txt
 
 Quest_Master relies on Google Sheets to track assignments. You need two main spreadsheets:
 
-### **Finding Your Google Spreadsheet and Data Sheet ID**
+### **Finding Your [Google Spreadsheet](https://docs.google.com/spreadsheets/) and Data Sheet ID**
 
-1. **Open Your Google Spreadsheet**
-   - Go to [[Google Sheets](https://docs.google.com/spreadsheets/)](https://docs.google.com/spreadsheets/).
+1. **Open Your [Google Spreadsheet](https://docs.google.com/spreadsheets/)**
    - Open the spreadsheet you want to use for Quest_Master.
    
 2. **Get the Spreadsheet ID**
@@ -65,6 +64,16 @@ Quest_Master relies on Google Sheets to track assignments. You need two main spr
    - Click **Share** in the top right of Google Sheets.
    - Add your service account email (from the JSON key file).
    - Set permission to **Editor**.
+
+### **Before Assigning Tasks**
+- Every user who will be assigned a task **must first enter their information** into the **Staff Sheet**.
+- Ensure their Discord ID and relevant roles are added correctly in the **Staff Sheet** before using `/assign` or `/bulkassign`.
+
+#### **Example Staff Document:**  
+[[Google Spreadsheet Example](https://docs.google.com/spreadsheets/d/1fwX6xHKACtr-61pCsQUVVmDM3rjIkDPDLShFY9o5npY/edit?usp=sharing)](https://docs.google.com/spreadsheets/d/1fwX6xHKACtr-61pCsQUVVmDM3rjIkDPDLShFY9o5npY/edit?usp=sharing)
+
+#### **Example Progress Document:**  
+[[Google Spreadsheet Example](https://docs.google.com/spreadsheets/d/1CV44SsLShporYYjFS_esFALAfrKZ_Wpd-jyc6RCyZbo/edit?gid=88965702)](https://docs.google.com/spreadsheets/d/1CV44SsLShporYYjFS_esFALAfrKZ_Wpd-jyc6RCyZbo/edit?gid=88965702)
 
 ---
 
@@ -120,3 +129,5 @@ python bot_brewery.py
 ```
 
 Once the bot is running, it will begin logging assignments and updating your Google Sheets automatically!
+
+---
